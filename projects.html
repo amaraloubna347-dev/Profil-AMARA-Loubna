@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - AMARA Loubna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="photo-profil.png" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <h1>AMARA <span>Loubna</span></h1>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> À propos</a></li>
+                <li><a href="skills.html"><i class="fas fa-code"></i> Compétences</a></li>
+                <li><a href="projects.html" class="active"><i class="fas fa-project-diagram"></i> Projets</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="projects-page">
+        <div class="container">
+            <div class="projects-header">
+                <h1>Mes Projets</h1>
+                <p>Découvrez mes réalisations académiques et professionnelles</p>
+            </div>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button class="filter-btn" data-filter="web">Développement Web</button>
+                <button class="filter-btn" data-filter="ai">Intelligence Artificielle</button>
+                <button class="filter-btn" data-filter="data">Science des Données</button>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Site Web Professionnel">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Développement Web</span>
+                            <span class="project-tag">Stage</span>
+                        </div>
+                        <h3>Site Web Professionnel</h3>
+                        <p>Création d'un site web professionnel pour l'entreprise Menara Préfa avec calculateur en ligne et page contact interactive.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Google Maps API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Assistant Intelligent">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">IA</span>
+                            <span class="project-tag">Base de données</span>
+                        </div>
+                        <h3>Assistant Intelligent UCA</h3>
+                        <p>Conception et développement d'un assistant intelligent intégré dans un site web pour l'Université Cadi Ayyad.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="data">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Analyse de Données">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Data Science</span>
+                            <span class="project-tag">Analyse</span>
+                        </div>
+                        <h3>Projet d'Analyse de Données</h3>
+                        <p>Analyse approfondie de jeux de données complexes avec visualisation interactive des résultats.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>SQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Machine Learning">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Machine Learning</span>
+                            <span class="project-tag">IA</span>
+                        </div>
+                        <h3>Modèle de Classification ML</h3>
+                        <p>Développement d'un modèle de machine learning pour la classification d'images avec interface web.</p>
+                        <div class="project-tech">
+                            <span>TensorFlow</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="photo-profil.png" alt="AMARA Loubna">
+                    <h3>AMARA Loubna</h3>
+                    <p>Étudiante en IA & Science des Données</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> À propos</a></li>
+                        <li><a href="skills.html"><i class="fas fa-chevron-right"></i> Compétences</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projets</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-envelope"></i> amara.loubna347@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +212 0613078226</p>
+                    <p><i class="fas fa-map-marker-alt"></i> El Kelaa des Sraghna, Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AMARA Loubna. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
